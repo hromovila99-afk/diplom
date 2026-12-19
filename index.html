@@ -353,6 +353,52 @@
 			color: #1a2980;
 			margin-bottom: 10px;
 		}
+		/* Фотогалерея работ */
+		.gallery-grid {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+			gap: 20px;
+			margin-top: 20px;
+		}
+
+		.gallery-item {
+			position: relative;
+			border-radius: 12px;
+			overflow: hidden;
+			box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+			background: #f8f9fa;
+			transition: transform 0.3s ease, box-shadow 0.3s ease;
+			height: 220px;
+		}
+
+		.gallery-item:hover {
+			transform: translateY(-6px);
+			box-shadow: 0 10px 20px rgba(38, 208, 206, 0.25);
+		}
+
+		.gallery-item img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			display: block;
+			transition: transform 0.4s ease;
+		}
+
+		.gallery-item:hover img {
+			transform: scale(1.06);
+		}
+
+		.gallery-caption {
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			right: 0;
+			background: linear-gradient(to top, rgba(26, 41, 128, 0.9), transparent);
+			color: white;
+			padding: 20px 15px 12px;
+			font-size: 0.95rem;
+			font-weight: bold;
+		}
 	</style>
 </head>
 
@@ -416,6 +462,29 @@
 							<p>Прайс-лист услуг</p>
 							<small>https://docs.google.com/</small>
 						</a>
+					</div>
+				</section>
+
+				<!-- Фотогалерея проектов -->
+				<section class="section">
+					<h3>Галерея работ</h3>
+					<div class="gallery-grid">
+						<div class="gallery-item">
+							<img src="photo1.jpg" alt="Веб-проект">
+							<div class="gallery-caption">Дизайн и вёрстка сайта</div>
+						</div>
+						<div class="gallery-item">
+							<img src="photo2.jpg" alt="3D модель в Blender">
+							<div class="gallery-caption">3D-модель в Blender</div>
+						</div>
+						<div class="gallery-item">
+							<img src="photo3.jpg" alt="Режим в Roblox Studio">
+							<div class="gallery-caption">Проект в Roblox Studio</div>
+						</div>
+						<div class="gallery-item">
+							<img src="photo4.jpg" alt="Инфографика и карточки">
+							<div class="gallery-caption">Дизайн карточек и графики</div>
+						</div>
 					</div>
 				</section>
 
